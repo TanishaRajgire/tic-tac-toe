@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="wrap">
+    <h1>Tic Tac Toe</h1>
+
+    <div class="mode">
+      <button class="mode-btn active" id="btn2p" onclick="setMode('2p')">2 Players</button>
+      <button class="mode-btn" id="btnai" onclick="setMode('ai')">vs Computer</button>
+    </div>
+
+    <div class="score">
+      <div class="score-card">
+        <p class="score-label" id="p1label">Player X</p>
+        <p class="score-val x" id="scoreX">0</p>
+      </div>
+      <div class="score-card">
+        <p class="score-label">Draws</p>
+        <p class="score-val" id="scoreDraw">0</p>
+      </div>
+      <div class="score-card">
+        <p class="score-label" id="p2label">Player O</p>
+        <p class="score-val o" id="scoreO">0</p>
+      </div>
+    </div>
+
+    <p class="status" id="status">X's turn</p>
+
+    <div class="board" id="board">
+      <div class="cell" onclick="handleClick(0)" id="c0"></div>
+      <div class="cell" onclick="handleClick(1)" id="c1"></div>
+      <div class="cell" onclick="handleClick(2)" id="c2"></div>
+      <div class="cell" onclick="handleClick(3)" id="c3"></div>
+      <div class="cell" onclick="handleClick(4)" id="c4"></div>
+      <div class="cell" onclick="handleClick(5)" id="c5"></div>
+      <div class="cell" onclick="handleClick(6)" id="c6"></div>
+      <div class="cell" onclick="handleClick(7)" id="c7"></div>
+      <div class="cell" onclick="handleClick(8)" id="c8"></div>
+    </div>
+
+    <button class="btn" onclick="resetGame()">New Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
